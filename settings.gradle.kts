@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "android-deep-dive-lab"
 include(":lab-android-runtime")
+include(":lab-kotlin-internals")
