@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Android(Deep Dive Lab"
-include(":app")
+rootProject.name = "android-deep-dive-lab"
+include(":lab-android-runtime")
