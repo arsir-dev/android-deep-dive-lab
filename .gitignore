@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+*.hprof
+*.perfetto-trace
+*.trace
+*.apk
+*.aab
+*.dex
