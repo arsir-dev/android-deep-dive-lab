@@ -16,7 +16,7 @@ Status legend: `[ ]` Belum mulai · `[/]` Sedang dibedah · `[x]` Selesai + terd
 ---
 
 ## 01. Kotlin Language Internals
-- [ ] 01.01 Kotlin Compiler Architecture
+- [/] 01.01 Kotlin Compiler Architecture
 - [ ] 01.02 Kotlin Frontend Compiler
 - [ ] 01.03 Kotlin Intermediate Representation (IR)
 - [ ] 01.04 Kotlin Bytecode Generation
