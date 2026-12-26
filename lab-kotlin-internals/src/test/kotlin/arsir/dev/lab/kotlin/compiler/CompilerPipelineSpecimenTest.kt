@@ -21,7 +21,7 @@ class CompilerPipelineSpecimenTest {
     }
 
     @Test
-    fun `data class methods are synthesized during IR lowering`() {
+    fun `data class method are synthesized during IR lowering`() {
         val methodNames = TokenSpecimen::class.java.declaredMethods.map { it.name }.toSet()
 
         assertTrue("component1" in methodNames)
@@ -33,6 +33,7 @@ class CompilerPipelineSpecimenTest {
         assertTrue("toString" in methodNames)
     }
 
+
     @Test
     fun `synthetic default stub resolves default value via bitmask`() {
         val facadeClass = Class.forName("arsir.dev.lab.kotlin.compiler.CompilerPipelineSpecimenKt")
@@ -41,10 +42,11 @@ class CompilerPipelineSpecimenTest {
             String::class.java,
             String::class.java,
             Int::class.javaPrimitiveType,
-            Any::class.java,
+            Any::class.java
         )
 
         val result = defaultStub.invoke(null, "Android", null, 2, null)
         assertEquals("Hello, Android!", result)
     }
+
 }
