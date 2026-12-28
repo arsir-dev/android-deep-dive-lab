@@ -1,10 +1,11 @@
 # [BB.TT] Nama Topik
 
-- **Area:** Nama Bab (contoh: 08. Concurrency & Asynchronous Programming)
+- **Area:** Nama Bab (contoh: 01. Kotlin Language Internals)
 - **Status:** `In Progress` / `Completed`
 - **Modul Terkait:** `:lab-kotlin-internals` / `:lab-android-runtime`
 - **Tanggal Mulai:** YYYY-MM-DD
-- **Target Kedalaman:** Langkah 1–4 (Eksperimen) / Langkah 1–6 (Build & Challenge)
+- **Target Kedalaman:** Langkah 1–6 (Eksperimen + Build from Scratch)
+- **Git Tag Milestone:** `vBB.TT-<slug>`
 
 ---
 
@@ -29,7 +30,7 @@ Catatan hasil membaca *source code* asli (AOSP di `cs.android.com`, `JetBrains/k
 Tautkan kode eksperimen di monorepo (misal: `lab-kotlin-internals/src/test/...`) dan catat hasil observasi nyata.
 
 - **Skenario Uji:** Apa yang dijalankan atau disengaja untuk diamati?
-- **Hasil Observasi:** Tempel potongan *decompiled bytecode*, *stacktrace*, angka *benchmark*, atau gambar dari `docs/assets/`.
+- **Hasil Observasi:** Tempel potongan *decompiled bytecode*, output `javap`, *stacktrace*, angka *benchmark*, atau gambar dari `docs/assets/`.
 
 ```
 // Cuplikan kode eksperimen atau hasil decompile paling penting
@@ -37,7 +38,7 @@ Tautkan kode eksperimen di monorepo (misal: `lab-kotlin-internals/src/test/...`)
 
 - **Koreksi Asumsi:** Apa yang ternyata berbeda dari hipotesis awal di bagian 1?
 
-## 5. Build from Scratch (Opsional di Sesi Lanjutan)
+## 5. Build from Scratch
 
 Catatan saat membangun versi mini dari mekanisme ini sendiri—bagian mana yang paling sulit ditiru dan *edge case* apa yang baru terasa saat membangunnya sendiri.
 
@@ -45,3 +46,14 @@ Catatan saat membangun versi mini dari mekanisme ini sendiri—bagian mana yang 
 
 - **Advanced Challenge:** Ide eksplorasi lanjutan jika ingin mendalami lebih jauh.
 - **Dampak ke Pekerjaan Produksi:** 2–3 poin konkret bagaimana temuan ini mengubah cara saya menulis kode, mendesain arsitektur, atau melakukan *code review* di proyek nyata.
+
+---
+
+## Checklist Penutupan Topik (Definition of Done)
+
+- [ ] Status di `docs/00-roadmap.md` diubah dari `[/]` ke `[x]`
+- [ ] Kode spesimen, *unit test*, dan prototipe (*Build from Scratch*) sudah di-`commit` dan `push`
+- [ ] Verifikasi lokal `./gradlew :lab-kotlin-internals:test :lab-android-runtime:assembleDebug` hijau (`BUILD SUCCESSFUL`)
+- [ ] Catatan 6 langkah terisi lengkap, di-`commit`, dan `push`
+- [ ] Workflow GitHub Actions CI pada commit penutup berstatus hijau
+- [ ] *Annotated tag* `vBB.TT-<slug>` dibuat pada commit penutup dan di-`push` ke `origin`
