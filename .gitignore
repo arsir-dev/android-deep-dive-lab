@@ -1,21 +1,43 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+
+# Java & Kotlin output files
+*.class
 /build
-/captures
+**/build/
+bin/
+gen/
+out/
 .externalNativeBuild
 .cxx
+
+# Gradle
+.gradle/
 local.properties
+
+# Android Studio / JetBrains IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Profiling & Traces
+/captures
 *.hprof
 *.perfetto-trace
 *.trace
-*.apk
-*.aab
-*.dex
+
+# Keystore files
+*.jks
+*.keystore
+*.pepk
+
+# OS / System generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
